@@ -6,6 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/FOCUS-Web_Security-0B4F3A?style=for-the-badge&logo=owasp&logoColor=00FF88&labelColor=0D1117" alt="Focus">
+  <img src="https://img.shields.io/badge/GOAL-Penetration_Tester-0B4F3A?style=for-the-badge&labelColor=0D1117" alt="Goal">
   <img src="https://img.shields.io/badge/STATUS-Always_Learning-0B4F3A?style=for-the-badge&logo=hackthebox&logoColor=00FF88&labelColor=0D1117" alt="Status">
 </p>
 
@@ -18,19 +19,14 @@
 ```bash
 ┌──(yamastio㉿kali)-[~]
 └─$ whoami
-  security researcher · Indonesia 🇮🇩
+  cybersecurity enthusiast · Indonesia 🇮🇩
 
 └─$ cat focus.txt
   [+] Web application security
   [+] Vulnerability assessment
   [+] Security scripting
+  [+] AI automation & agents
   [+] Web & mobile development
-
-└─$ cat goal.txt
-  [>] Penetration Tester
-
-└─$ cat mindset.txt
-  "Understand the weakness. Learn the fix."
 ```
 
 </td>
@@ -55,6 +51,7 @@
 </p>
 
 <p align="center">
+  <a href="https://nancynesia.com"><img src="https://img.shields.io/badge/Website-0B4F3A?style=for-the-badge&logo=hugo&logoColor=00FF88" alt="Website"></a>
   <a href="mailto:yamastio@gmail.com"><img src="https://img.shields.io/badge/Email-0B4F3A?style=for-the-badge&logo=gmail&logoColor=00FF88" alt="Email"></a>
   <a href="https://www.linkedin.com/in/muhamad-yamastio-sektiningtyas-4b943733b/"><img src="https://img.shields.io/badge/LinkedIn-0B4F3A?style=for-the-badge&logo=linkedin&logoColor=00FF88" alt="LinkedIn"></a>
 </p>
